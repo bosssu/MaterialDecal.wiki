@@ -1,8 +1,13 @@
-### Typical configuration file
+### Resources
+* standard materials
+
+[standard material package](https://drive.google.com/file/d/1Fb2GHFzH0xg0vsD389OnGK_TVO74vlvC/view?usp=sharing)
+* custom material
 
 [You can refer to this resource.](https://drive.google.com/file/d/1nVRh5ji7IND3epmVtQnGjhvWOzrqjq4R/view?usp=sharing)
 
 [This is the original unity resource.](https://drive.google.com/file/d/1C3zpUv6EH346-3-WIXUU-lis8bN56pqa/view?usp=drive_link)
+### Typical configuration file
 
 The following figure is a typical material attribute configuration file. A configuration file can define the attributes of multiple materials in the assetbundle package. The following is a brief explanation of each label.
 
