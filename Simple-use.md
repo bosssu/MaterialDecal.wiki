@@ -17,6 +17,8 @@ You don't need to do other extra operations. When you select a material, the cor
 
 ### For custom materials, you may need to know something about unity material:
 1. If you want to adjust your custom material properties in real time, you need to make a file for material property configuration first. [Refer to here for details on how to make it](https://github.com/bosssu/MaterialDecal/wiki/How-to-make-a-material-configuration-file).
+
+> Of course, if you just need to project the material, you don't need to adjust the material properties. There is no need to create a configuration file.
 2. put the configuration file in the same directory as assetbundle. And keep the file name the same. Plug-ins will read this configuration file and generate corresponding parameter mappings for adjustment.
 
 ![image](https://github.com/user-attachments/assets/05f7cef4-458f-42c2-ba5d-f3fb0e712fbc)
